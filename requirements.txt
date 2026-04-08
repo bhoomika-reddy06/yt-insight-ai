@@ -1,0 +1,6 @@
+streamlit
+groq
+yt-dlp
+youtube-transcript-api
+fpdf
+python-dotenv
